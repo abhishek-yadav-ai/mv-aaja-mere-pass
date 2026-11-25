@@ -14,13 +14,13 @@
 
 | Shot | Timeline | Bar / Beats | Frames | Lyric / Musical Cue | Lip-Sync? | Flow Mode | Camera Grammar & Visual Role |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **#28** | `1:04.125 – 1:06.125` | Bar 33 (4b) | `48f` | *"Baa-hon mein aa-jaa..."* | **YES (Vocal #1)** | Start Only | **Tight dirty OTS close-up** past Aryan's blurred shoulder onto Zoya singing softly up close |
-| **#29** | `1:06.125 – 1:08.125` | Bar 34 (4b) | `48f` | *"...door na jaa..."* | No | Start + End | **Low-angle `24mm` sweeping `120°` orbital two-shot** circling them in drifting floor fog |
-| **#30** | `1:08.125 – 1:10.125` | Bar 35 (4b) | `48f` | *"Is cra-zy night ka..."* | No | **Banked `shot_c1b_4`** *(or NEW float)* | **Banked `shot_c1b_4_15ad0386.mp4`** (`00:00:00.25 @ 1.0×`, `0` cr) — or optional high-angle diagonal float |
-| **#31** | `1:10.125 – 1:12.125` | Bar 36 (4b) | `48f` | *"...ma-za tu u-thaa!"* | **YES (Vocal #2)** | Start Only | **Off-center `85mm` lateral glide-in** on Zoya in left third as beat teases back |
-| **#32A** | `1:12.125 – 1:13.125` | Bar 37 b1–2 (2b) | `24f` | **[FILTERED KICK]** Pulse 1 | No | Start Only | **`100mm` macro hand-on-sleeve** — Zoya's silver bangles grazing Aryan's gold-embroidered cuff |
-| **#32B** | `1:13.125 – 1:14.125` | Bar 37 b3–4 (2b) | `24f` | **[FILTERED KICK]** Pulse 2 | No *(3-hit bank)* | Start Only | **Aryan `@loc_void_lasers` Dutch-tilt pulse** (`24f`; banks 2 extra `24f` hits for Chorus 2 / Rap 2) |
-| **#33** | `1:14.125 – 1:16.125` | Bar 38 (4b) | `48f` | **[RISER BUILD]** → Chorus 2A | No | Start + End | **`24mm` low-angle reverse pullback** revealing duo & `~15` clubgoers raising arms into the drop |
+| **#28** | `1:04.125 – 1:06.125` | Bar 33 (4b) | `48f` | *"Baa-hon mein aa-jaa..."* | **YES (Vocal #1)** | Start Only (`shot_28_2d8db010.mp4`) | **Tight dirty OTS close-up** past Aryan's blurred shoulder onto Zoya singing softly (`00:00:00.92 @ 1.02×`) |
+| **#29** | `1:06.125 – 1:08.125` | Bar 34 (4b) | `48f` | *"...door na jaa..."* | No | Start + End (`shot_29_7972caea.mp4`) | **Low-angle `24mm` sweeping `120°` orbital spin** — Aryan leads Zoya's hand through a fluid spin (`00:00:00.15 @ 1.30×`) |
+| **#30** | `1:08.125 – 1:10.125` | Bar 35 (4b) | `48f` | *[Instrumental Pad Breath]* | No | Start Only (`shot_30_ae8af198.mp4`) | **`28mm` elevated `32°` diagonal crane descent** — Zoya hand-on-shoulder mid-laugh/groove (`00:00:00.25 @ 1.0×`) |
+| **#32A** | `1:10.125 – 1:11.125` | Bar 36 b1–2 (2b) | `24f` | **[SYNTH BUILD]** Pulse 1 | No | Start Only (`shot_32a_bdf85cf2.mp4`) | **`100mm` macro hand-on-sleeve** (`00:00:00.30 @ 1.20×`) |
+| **#32B** | `1:11.125 – 1:12.125` | Bar 36 b3–4 (2b) | `24f` | **[SYNTH BUILD]** Pulse 2 | No *(3-hit bank)* | Start Only (`shot_32b_e72ac59b.mp4`) | **Aryan `@loc_void_lasers` Dutch-tilt pulse** (`00:00:00.00 @ 1.0×`; banks `1.00–2.00s` & `2.00–3.00s`) |
+| **#33** | `1:12.125 – 1:14.125` | Bar 37 (4b) | `48f` | **[FILTERED KICK]** *"Baahon mein aaja, door na jaa"* | No | Start + End (`shot_33_62e8f609.mp4`) | **`35mm` → `18mm` 3/4 side-rear reverse pullback** & crowd arms-up surge (`00:00:00.15 @ 1.30×`) |
+| **#31** | `1:14.125 – 1:16.125` | Bar 38 (4b) | `48f` | *"Is crazy night ka **ma-za tu u-thaa!**"* → Chorus 2A | **YES (Vocal #2)** | Start Only (`shot_31_6441644f.mp4`) | **Off-center `85mm` lateral glide-in** on Zoya singing `"Ma-za tu u-thaa!"` (`00:00:00.15 @ 1.35×`) |
 
 *(Frame Check: `48 + 48 + 48 + 48 + 24 + 24 + 48 = 288 frames` / `12.000s` exact.)*
 
@@ -39,39 +39,39 @@
 > `85mm eye-level tight dirty over-the-shoulder close-up inside an intimate darkened upscale lounge-club bathed in lush electric magenta and cyan mist: the heavily out-of-focus dark silhouette of @char_aryan's left shoulder, gold bomber sleeve embroidery, and edge of his tinted amber sunglasses frames the left foreground third, while razor-sharp focus locks closely onto @char_zoya in the right-center frame (wearing her sparkling purple sequined corset top, silver hoop earrings, and wavy dark hair glowing with dreamy magenta rim light), leaning slightly closer with warm, magnetic eye contact and lips slightly parted mid-song, soft neon bokeh drifting across the dark club behind her.`
 
 **Step 5 — Video Animation Prompt (Zero `@` Tags):**
-> `Silky, intimate lateral micro-glide drifting gently right past the blurred foreground shoulder at smooth 120 BPM ballad-groove tempo: holding warm eye contact across the close hazy space with zero body turn, the woman tilts her chin softly and sings with smooth, breathy Hindi dance-pop vocal delivery, her lips clearly enunciating the 2-second lyric "Baa-hon mein aa-jaa" as lush magenta and cyan mist swirls softly behind her.`
+> `Silky, intimate lateral micro-glide drifting gently right past the blurred foreground shoulder at smooth 120 BPM ballad-groove tempo: holding warm eye contact across the close hazy space with zero body turn, the woman tilts her chin softly and sings with smooth, breathy Hindi dance-pop vocal delivery, her lips clearly enunciating the 2-second lyric "Baa-hon mein aa-jaa" as lush magenta and cyan mist swirls softly behind her, clean borderless cinema frame with no subtitles, no captions, and no on-screen text.`
 
 ---
 
-### Shot #29 — Low-Angle `120°` Orbital Two-Shot (*"Door na jaa"*)
+### Shot #29 — Low-Angle `120°` Orbital Hand-Spin (*"Door na jaa"*)
 * **Target File:** `shot_29.mp4`
 * **Timeline:** `1:06.125 – 1:08.125` (`2.00s` — 4 Beats / `48f`)
 * **Cue:** Bar 34 (*"...door na jaa..."*)
-* **Mode:** Start + End Frame (`29A` + `29B`) • **Ingredients (Step 4):** `@char_aryan`, `@char_zoya`
-* **Edit Note:** Keep at `1.0×` natural speed for weightless orbital motion.
+* **Mode:** Start + End Frame (`kf_29_start` + `kf_29_end`) • **Ingredients (Step 4):** `@char_aryan`, `@char_zoya`
+* **Edit Note:** Keep at `1.0×` natural speed for weightless orbital motion; zero camera eye-contact.
 
-**Step 4 — Start Frame (`29A`):**
-> `24mm low-angle (18-degree upward) wide-medium two-shot inside an intimate upscale lounge-club dancefloor blanketed in ankle-high swirling cyan and electric magenta fog: standing close together at center floor beneath the dimmed cyan-magenta LED ceiling grid, @char_aryan (on the left, wearing his open black satin bomber jacket with gold sleeve embroidery, silver chains, and tinted amber sunglasses) and @char_zoya (on the right, wearing her sparkling purple sequined corset top, black high-waisted trousers, silver hoops, and stacked silver bangles, wavy dark hair backlit in magenta) sway gently to the groove facing forward at a slight angle toward each other with warm closed-mouth smirks, surrounded loosely at the edges by about fifteen dark silhouetted clubgoers.`
+**Step 4 — Start Frame (`kf_29_start`):**
+> `24mm low-angle (20-degree upward) dynamic wide-medium two-shot inside an intimate upscale lounge-club dancefloor blanketed in swirling ankle-high cyan and electric magenta fog: caught mid-stride dancing across the glowing fog rather than standing still, @char_aryan (on the left, wearing his open black satin bomber jacket with gold sleeve embroidery, silver chains, and tinted amber sunglasses) holds @char_zoya's right hand aloft as he guides her into a graceful club spin—@char_zoya (on the right, wearing her sparkling purple sequined corset top, black high-waisted trousers, silver hoops, and stacked silver bangles, wavy dark hair flying slightly in motion) steps playfully forward looking toward Aryan with a radiant smile, neither looking at the camera, surrounded loosely at the edges by about fifteen dark silhouetted clubgoers under the dimmed cyan-magenta LED ceiling grid.`
 
-**Step 4 — End Frame (`29B`) — Ingredients:** `Start Frame 29A`, `@char_aryan`, `@char_zoya`
-> `24mm low-angle (18-degree upward) wide-medium two-shot orbiting 120 degrees counterclockwise around the exact same duo, glowing floor fog, and club lighting of Start Frame 29A: the camera has circled smoothly around to the opposite side so @char_zoya now occupies the left-center midground and @char_aryan occupies the right-center midground in sharp cyan and magenta rim light, both holding cool, magnetic closed-mouth smirks with the dimmed LED ceiling grid and about fifteen loosely spaced blurred silhouettes drifting in parallax behind them.`
+**Step 4 — End Frame (`kf_29_end`) — Ingredients:** `kf_29_start`, `@char_aryan`, `@char_zoya`
+> `24mm low-angle (20-degree upward) dynamic wide-medium two-shot orbiting 120 degrees counterclockwise around the exact same dancing duo, glowing floor fog, and club lighting of the start frame image: the camera has swept around to the opposite side mid-dance so @char_zoya (wavy hair flowing, sequined corset catching electric magenta rim light) now occupies the left-center midground stepping close to @char_aryan on the right-center midground (amber sunglasses and gold bomber embroidery catching cyan rim light), both locked in lively eye contact mid-groove with zero gaze toward the camera as the dimmed LED ceiling grid and about fifteen blurred club silhouettes glide in parallax behind them.`
 
 **Step 5 — Video Animation Prompt (Zero `@` Tags):**
-> `Smooth, weightless 120-degree low-angle orbital gimbal arc circling continuously counterclockwise through the glowing floor fog at steady 120 BPM club speed: keeping their shoulders steady with zero abrupt turns, the man and the woman sway effortlessly in sync with subtle closed-mouth smirks as volumetric cyan and electric magenta beams and blurred club silhouettes glide smoothly around them.`
+> `Smooth, weightless 120-degree low-angle orbital gimbal arc circling continuously counterclockwise through glowing floor fog at steady 120 BPM tempo: keeping natural forward-facing posture without awkward neck twists, the man gently guides the woman's raised hand through a fluid dance spin until they glide close together mid-groove looking at each other rather than the lens, volumetric cyan and magenta beams sweeping in rich parallax around them.`
 
 ---
 
-### Shot #30 — Smooth Duo-Walk / High-Angle Diagonal Float (*"Is crazy night ka"*)
-* **Target File:** **Option A (Zero Flow Credits):** Use banked `shot_c1b_4_15ad0386.mp4` (`00:00:00.25 – 00:00:02.25`, `48f` @ `1.0×`) **OR Option B (New Clip):** `shot_30.mp4`
+### Shot #30 — Elevated Diagonal Crane Glide (*"Is crazy night ka"*)
+* **Target File:** `shot_30.mp4` *(skipped `shot_c1b_4_15ad0386.mp4` to avoid flat camera-stare)*
 * **Timeline:** `1:08.125 – 1:10.125` (`2.00s` — 4 Beats / `48f`)
 * **Cue:** Bar 35 (*"Is crazy night ka..."*)
-* **Note on Option A:** `shot_c1b_4_15ad0386.mp4` already shows Aryan (amber sunglasses, gold-embroidered bomber, silver chains) stepping cleanly forward while Zoya (purple sequined corset) drifts gracefully behind him in cyan-magenta haze—a natural fit here for `0` credits. Generate Option B below only if you want an overhead-to-eye camera angle instead.
+* **Mode:** Start Frame Only (`kf_30_start`) • **Ingredients (Step 4):** `@char_aryan`, `@char_zoya`
 
-**Step 4 — Start Frame (`30A` — Optional New Clip) • Ingredients:** `@char_aryan`, `@char_zoya`
-> `35mm elevated diagonal (28-degree downward) medium-wide tracking shot inside an intimate upscale lounge-club bathed in glowing electric cyan and magenta floor fog: gliding diagonally toward @char_aryan (foreground-right, wearing his open black satin bomber jacket with gold sleeve embroidery, silver chains, and tinted amber sunglasses) and @char_zoya (midground-left, wearing her sparkling purple sequined corset top, black trousers, silver hoops, and wavy dark hair) as they groove loosely side-by-side through the drifting mist with cool closed-mouth smirks, about fifteen loosely spaced silhouetted clubgoers swaying under the cyan-magenta LED ceiling grid behind them.`
+**Step 4 — Start Frame (`kf_30_start`):**
+> `28mm elevated diagonal (32-degree downward) wide-medium crane shot inside an intimate upscale lounge-club bathed in glowing cyan and electric magenta floor mist: angled dynamically from above and off-axis as @char_aryan (wearing his open black satin bomber jacket with gold sleeve embroidery, silver chains, and tinted amber sunglasses) and @char_zoya (wearing her sparkling purple sequined corset top, black high-waisted trousers, silver hoops, and stacked silver bangles) groove fluidly side-by-side through the hazy dancefloor clearing—Zoya mid-step laughing lightly with one hand resting on Aryan's shoulder and head angled toward him, Aryan stepping smoothly forward smiling toward the dancefloor lights with zero gaze at the camera—surrounded by about fifteen loosely spaced silhouetted clubgoers swaying under the glowing cyan-magenta LED ceiling grid.`
 
 **Step 5 — Video Animation Prompt (Zero `@` Tags):**
-> `Fluid diagonal crane descent gliding smoothly downward toward eye-level at relaxed 120 BPM speed: the man and the woman groove effortlessly forward together through swirling cyan and magenta floor mist with confident closed-mouth smirks while the dimmed neon ceiling grid and sweeping club lights drift softly overhead.`
+> `Fluid elevated diagonal crane descent gliding smoothly downward and diagonally left-to-right at relaxed 120 BPM club speed: the man and the woman groove effortlessly forward across the swirling cyan and magenta floor fog in lively physical chemistry—she sways and laughs toward him with one hand lightly on his shoulder while he steps smoothly to the beat without looking at the camera—as the dimmed neon LED ceiling grid and sweeping club beams drift overhead.`
 
 ---
 
@@ -86,7 +86,7 @@
 > `85mm eye-level off-center medium close-up inside an intimate darkened upscale lounge-club filled with vibrant electric magenta and cyan haze: framed in the left third of the image with blurred neon reflections and softly out-of-focus club silhouettes filling the right negative space, @char_zoya (wearing her sparkling purple sequined corset top, silver hoop earrings, and stacked silver bangles, wavy dark hair catching bright cyan-magenta rim light) leans playfully toward the lens with sparkling eyes, lips slightly parted mid-song, and one hand lifted lightly near her shoulder ready to accent the rising beat.`
 
 **Step 5 — Video Animation Prompt (Zero `@` Tags):**
-> `Smooth lateral telephoto glide drifting right-to-left while easing gently closer at upbeat 120 BPM club tempo: tossing her wavy hair slightly and gesturing playfully with her raised hand on the beat, the woman sings directly into the camera with energetic, inviting Hindi dance-pop vocal delivery, her lips clearly enunciating the 2-second lyric "Ma-za tu u-thaa!" as glowing cyan and magenta club lights pulse softly behind her.`
+> `Smooth lateral telephoto glide drifting right-to-left while easing gently closer at upbeat 120 BPM club tempo: tossing her wavy hair slightly and gesturing playfully with her raised hand on the beat, the woman sings directly into the camera with energetic, inviting Hindi dance-pop vocal delivery, her lips clearly enunciating the 2-second lyric "Ma-za tu u-thaa!" as glowing cyan and magenta club lights pulse softly behind her, clean borderless frame with no subtitles and no on-screen text.`
 
 ---
 
@@ -126,14 +126,14 @@
 * **Target File:** `shot_33.mp4`
 * **Timeline:** `1:14.125 – 1:16.125` (`2.00s` — 4 Beats / `48f`)
 * **Cue:** Bar 38 (**Snare / Synth Riser** peaking right into **Chorus 2A Drop at `1:16.125`**)
-* **Mode:** Start + End Frame (`33A` + `33B`) • **Ingredients (Step 4):** `@char_aryan`, `@char_zoya`
-* **Edit Note:** Speed-ramp `1.0×` → `1.15×` if Flow eases out slow, ensuring the final frame hits maximum strobe brightness right before Chorus 2A (`1:16.125`).
+* **Mode:** Start + End Frame (`kf_33_start` + `kf_33_end`) • **Ingredients (Step 4):** `@char_aryan`, `@char_zoya`
+* **Edit Note:** Speed-ramp `1.0×` → `1.15×` if Flow eases out slow, ensuring the final frame hits maximum strobe brightness right before Chorus 2A (`1:16.125`); zero camera eye-contact.
 
-**Step 4 — Start Frame (`33A`):**
-> `35mm slightly low-angle (10-degree upward) medium two-shot inside an intimate upscale lounge-club dancefloor swirling with electric cyan and magenta fog: side-by-side at center floor, @char_aryan (in his open black satin bomber jacket with gold sleeve embroidery, silver chains, and tinted amber sunglasses) and @char_zoya (in her sparkling purple sequined corset top, black high-waisted trousers, silver hoops, and wavy dark hair) stand shoulder-to-shoulder facing forward with building hype energy and big confident closed-mouth grins, intense white-cyan riser backlighting beginning to flare behind them.`
+**Step 4 — Start Frame (`kf_33_start`):**
+> `35mm low-angle (16-degree upward) three-quarter side-rear tracking shot inside an intimate upscale lounge-club dancefloor swirling with electric cyan and white riser fog: shooting past the three-quarter profile of @char_aryan (left, tinted amber sunglasses clearly visible in side-three-quarter rim light, open black satin bomber jacket with gold sleeve embroidery) and @char_zoya (right, purple sequined corset top, stacked silver bangles, wavy dark hair backlit in hot magenta) as both stride energetically forward away from the left foreground toward the blazing cyan-magenta DJ booth lights ahead—never looking at the camera—each raising one arm high in anticipation as intense white-cyan riser beams flare ahead of them.`
 
-**Step 4 — End Frame (`33B`) — Ingredients:** `Start Frame 33A`, `@char_aryan`, `@char_zoya`
-> `18mm ultra-wide low-angle (15-degree upward) full-room shot pulled swiftly back from Start Frame 33A across the exact same lounge-club dancefloor: @char_aryan and @char_zoya now stand center floor with arms lifted in hype anticipation as the cyan-magenta LED ceiling grid overhead blazes brightly and about fifteen loosely spaced silhouetted clubgoers flanking them throw their hands up into brilliant white, cyan, and magenta volumetric riser beams.`
+**Step 4 — End Frame (`kf_33_end`) — Ingredients:** `kf_33_start`, `@char_aryan`, `@char_zoya`
+> `18mm ultra-wide low-angle (18-degree upward) full-room shot pulled swiftly back from the start frame image across the exact same lounge-club dancefloor: @char_aryan and @char_zoya now stand center floor angled three-quarters toward the blazing stage lights with both arms raised high in hype climax as the cyan-magenta LED ceiling grid overhead erupts brightly and about fifteen loosely spaced silhouetted clubgoers flanking them throw their hands up into blinding white, electric cyan, and magenta volumetric riser beams.`
 
 **Step 5 — Video Animation Prompt (Zero `@` Tags):**
-> `Fast, exhilarating reverse tracking pullback sweeping swiftly backward from medium two-shot to ultra-wide full-room scale at accelerating 120 BPM riser tempo: the man and the woman lift their arms together in synchronized hype energy as surrounding silhouetted dancers raise their hands and blinding white, electric cyan, and magenta ceiling lights surge brighter toward the drop.`
+> `Fast, exhilarating reverse tracking pullback sweeping swiftly backward from tight three-quarter profile into ultra-wide full-room scale at accelerating 120 BPM riser tempo: keeping their eyes focused forward toward the blazing dancefloor lights rather than the lens, the man and the woman stride forward and throw their arms up in synchronized hype energy as surrounding silhouetted dancers raise their hands and blinding white, cyan, and magenta ceiling lights surge brighter toward the drop.`
