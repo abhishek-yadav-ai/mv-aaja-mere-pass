@@ -79,11 +79,11 @@
 * **Target File:** `shot_31.mp4` • **Enable Google Flow Audio/Dialogue**
 * **Timeline:** `1:10.125 – 1:12.125` (`2.00s` — 4 Beats / `48f`)
 * **Cue:** Bar 36 (*"...ma-za tu u-thaa!"* — leads straight into `1:12.125` filtered kick)
-* **Mode:** Start Frame Only (`31A`) • **Ingredients (Step 4):** `@char_zoya`
+* **Mode:** Start Frame Only (`kf_31_start_v2`, refreshed `1K`-gated) • **Ingredients (Step 4):** `@char_zoya`
 * **Edit Note:** Keep at `1.0×`–`1.05×`, syllable-sync via FFmpeg `setpts` (`-an`).
 
-**Step 4 — Start Frame (`31A`):**
-> `85mm eye-level off-center medium close-up inside an intimate darkened upscale lounge-club filled with vibrant electric magenta and cyan haze: framed in the left third of the image with blurred neon reflections and softly out-of-focus club silhouettes filling the right negative space, @char_zoya (wearing her sparkling purple sequined corset top, silver hoop earrings, and stacked silver bangles, wavy dark hair catching bright cyan-magenta rim light) leans playfully toward the lens with sparkling eyes, lips slightly parted mid-song, and one hand lifted lightly near her shoulder ready to accent the rising beat.`
+**Step 4 — Start Frame (`kf_31_start_v2`):**
+> `85mm eye-level off-center chest-up close-up inside an intimate darkened upscale lounge-club filled with vibrant electric magenta and cyan haze (face filling ~30% of frame height for strict likeness lock): framed in the left third with blurred neon reflections and softly out-of-focus club silhouettes in the right negative space, @char_zoya (exact canonical face and proportions, wearing her sparkling purple sequined corset top, silver hoop earrings, and stacked silver bangles, wavy dark hair catching bright cyan-magenta rim light) leans playfully toward the lens with sparkling eyes, lips slightly parted mid-song, and one hand lifted lightly near her shoulder ready to accent the rising beat.`
 
 **Step 5 — Video Animation Prompt (Zero `@` Tags):**
 > `Smooth lateral telephoto glide drifting right-to-left while easing gently closer at upbeat 120 BPM club tempo: tossing her wavy hair slightly and gesturing playfully with her raised hand on the beat, the woman sings directly into the camera with energetic, inviting Hindi dance-pop vocal delivery, her lips clearly enunciating the 2-second lyric "Ma-za tu u-thaa!" as glowing cyan and magenta club lights pulse softly behind her, clean borderless frame with no subtitles and no on-screen text.`

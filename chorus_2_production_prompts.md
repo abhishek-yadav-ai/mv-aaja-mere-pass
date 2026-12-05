@@ -56,10 +56,10 @@
 
 ### Shot #34B — Dirty DJ-Booth Foreground Dancefloor Explosion
 * **Target File:** `shot_34.mp4` • **Timeline:** `1:16.625 – 1:18.125` (`36f` @ `1.0×`–`1.1×`)
-* **Mode:** Start Frame Only (`kf_34_start`) • **Ingredients (Step 4):** `@char_aryan`, `@char_zoya`
+* **Mode:** Start Frame Only (`kf_34_start_v2`, refreshed `1K`-gated) • **Ingredients (Step 4):** `@char_aryan`, `@char_zoya`
 
-**Step 4 — Start Frame (`kf_34_start`):**
-> `24mm slightly high-angle wide shot framed from behind an upscale nightclub DJ booth looking past out-of-focus glowing mixer knobs and spinning turntables in the lower foreground across the dancefloor clearing: @char_aryan (wearing his open black satin bomber jacket with gold sleeve embroidery, silver chains, and tinted amber sunglasses) and @char_zoya (wearing her sparkling purple sequined corset top, black high-waisted trousers, silver hoops, and stacked silver bangles) erupt into energetic side-by-side dance motion in the midground surrounded by about fifteen loosely spaced silhouetted clubgoers with raised hands, blinding cyan and electric magenta laser fans blasting from overhead LED ceiling grids.`
+**Step 4 — Start Frame (`kf_34_start_v2`):**
+> `35mm slightly high-angle medium two-shot framed just over the near edge of an upscale nightclub DJ booth looking past out-of-focus glowing mixer knobs in the lower foreground edge onto the dancefloor clearing close ahead: @char_aryan (left-center waist-up with crisp facial detail, open black satin bomber jacket with gold sleeve embroidery, silver chains, and tinted amber sunglasses) and @char_zoya (right-center waist-up with crisp facial detail, sparkling purple sequined corset top, silver hoops, and stacked silver bangles) bounce energetically side-by-side in the close midground surrounded by ~15 loosely spaced silhouetted clubgoers with raised hands, blinding cyan and electric magenta laser fans blasting from overhead LED ceiling grids.`
 
 **Step 5 — Video Animation Prompt (Zero `@` Tags):**
 > `Punchy handheld camera surge gliding slightly forward over the blurred glowing DJ mixer in the foreground at explosive 120 BPM club tempo: out on the hazy dancefloor clearing, the man and the woman bounce energetically to the drop with arms raised in sync with about fifteen surrounding silhouettes as blinding cyan and electric magenta strobes flash overhead.`
@@ -69,10 +69,10 @@
 ### Shot #35 — Diagonal Stride Lip-Sync (*"Doori na tu rakh"*)
 * **Target File:** `shot_35.mp4` • **Enable Google Flow Audio/Dialogue**
 * **Timeline:** `1:18.125 – 1:20.125` (`48f`, syllable-sync via FFmpeg `setpts` + `-an`)
-* **Mode:** Start Frame Only (`kf_35_start`) • **Ingredients (Step 4):** `@char_aryan`, `@char_zoya`
+* **Mode:** Start Frame Only (`kf_35_start_v2`, refreshed `1K`-gated) • **Ingredients (Step 4):** `@char_aryan`, `@char_zoya`
 
-**Step 4 — Start Frame (`kf_35_start`):**
-> `35mm eye-level dynamic tracking medium shot inside an intimate upscale lounge-club dancefloor bathed in swirling cyan and magenta fog: caught mid-stride walking diagonally across the glowing floor, @char_zoya (in her sparkling purple sequined corset top, black trousers, silver hoop earrings, and stacked silver bangles, wavy dark hair flowing) holds @char_aryan's black satin bomber lapel playfully as she pulls him along with sparkling eyes and lips slightly parted mid-song; beside her in slight depth blur, @char_aryan (wearing his gold-embroidered black bomber jacket, silver chains, and tinted amber sunglasses) steps smoothly forward with an amused closed-mouth smirk, about fifteen loosely spaced dark club silhouettes and cyan-magenta beams behind them.`
+**Step 4 — Start Frame (`kf_35_start_v2`):**
+> `50mm eye-level chest-up dynamic tracking medium close-up inside an intimate upscale lounge-club dancefloor bathed in swirling cyan and magenta fog (faces large and razor-sharp): caught mid-stride walking diagonally forward, @char_zoya (left-center, exact canonical face, sparkling purple sequined corset top, silver hoop earrings, and stacked silver bangles, wavy dark hair flowing) holds @char_aryan's black satin bomber lapel playfully as she pulls him along with sparkling eyes and lips slightly parted mid-song; tight beside her on the right-center, @char_aryan (gold-embroidered black bomber jacket, silver chains, and tinted amber sunglasses) steps smoothly forward with an amused closed-mouth smirk, ~15 loosely spaced dark club silhouettes and cyan-magenta beams blurred behind them.`
 
 **Step 5 — Video Animation Prompt (Zero `@` Tags):**
 > `Dynamic lateral-reverse tracking glide matching the subjects' diagonal stride at upbeat 120 BPM club tempo: tugging playfully at the man's jacket lapel as they walk briskly forward together through glowing haze, the woman tosses her wavy hair and sings energetically with crisp Hindi dance-pop delivery, her lips clearly enunciating "Doo-ri na tu rakh" while the man steps smoothly beside her with a confident smirk, clean borderless cinema frame with no subtitles, no captions, and no on-screen text.`
@@ -96,10 +96,13 @@
 
 ### Shot #37 — Backlit Rim-Lit Dual Groove (`28mm` Dutch Tilt)
 * **Target File:** `shot_37.mp4` • **Timeline:** `1:24.125 – 1:26.125` (`48f`)
-* **Mode:** Start Frame Only (`kf_37_start`) • **Ingredients (Step 4):** `@char_aryan`, `@char_zoya`
+* **Mode:** Start + End Frame (`kf_37_start_v2` + `kf_37_end_v2`, refreshed `1K`-gated) • **Ingredients (Step 4):** `@char_aryan`, `@char_zoya`
 
-**Step 4 — Start Frame (`kf_37_start`):**
-> `28mm slightly low-angle oblique three-quarter shot with a 12-degree Dutch tilt inside a smoky upscale lounge-club: strongly backlit by blazing electric cyan and hot magenta volumetric spotlights so vivid neon rim light traces their silhouettes, @char_aryan (wearing his open black satin bomber jacket with gold sleeve embroidery, silver chains, and tinted amber sunglasses) and @char_zoya (wearing her sparkling purple sequined corset top, black trousers, silver hoops, and stacked silver bangles) groove side-by-side angled forty-five degrees across the frame with synchronized shoulder drops and one hand lifted each in rhythm, never looking toward the camera, surrounded by about fifteen loosely spaced dark silhouettes in the glowing fog.`
+**Step 4 — Start Frame (`kf_37_start_v2`):**
+> `35mm slightly low-angle oblique waist-up three-quarter two-shot with a 12-degree Dutch tilt inside a smoky upscale lounge-club (crisp, well-lit faces with >=22% frame height): rim-lit cleanly by electric cyan and hot magenta volumetric spotlights without obscuring facial features, @char_aryan (left-center, open black satin bomber jacket with gold sleeve embroidery, silver chains, and tinted amber sunglasses) and @char_zoya (right-center, sparkling purple sequined corset top, silver hoops, and stacked silver bangles) groove side-by-side angled forty-five degrees across the frame with synchronized shoulder drops and one hand lifted each in rhythm, never looking toward the camera, ~15 loosely spaced dark silhouettes in the glowing fog.`
+
+**Step 4 — End Frame (`kf_37_end_v2`) — Ingredients:** `kf_37_start_v2`, `@char_aryan`, `@char_zoya`
+> `35mm slightly low-angle oblique waist-up three-quarter two-shot pushed slightly closer and orbited 20 degrees around the exact same duo, Dutch tilt, and cyan-magenta lighting of Start Frame kf_37_start_v2: @char_aryan and @char_zoya have completed their synchronized beat pop smiling energetically toward each other mid-groove with crisp, undistorted canonical faces and zero gaze at the camera.`
 
 **Step 5 — Video Animation Prompt (Zero `@` Tags):**
 > `Energetic oblique tracking push gliding diagonally across the backlit haze at crisp 120 BPM club tempo: the man and the woman hit synchronized shoulder pops and rhythmic hand waves side-by-side angled across the frame without looking at the lens as bright cyan and magenta spotlights flare behind their rim-lit silhouettes.`
@@ -109,10 +112,10 @@
 ### Shot #38 — Whip-Arc Two-Shot Lip-Sync (*"Saath mein ab"*)
 * **Target File:** `shot_38.mp4` • **Enable Google Flow Audio/Dialogue**
 * **Timeline:** `1:26.125 – 1:28.125` (`48f`, syllable-sync via FFmpeg `setpts` + `-an`)
-* **Mode:** Start Frame Only (`kf_38_start`) • **Ingredients (Step 4):** `@char_aryan`, `@char_zoya`
+* **Mode:** Start Frame Only (`kf_38_start_v2`, refreshed `1K`-gated) • **Ingredients (Step 4):** `@char_aryan`, `@char_zoya`
 
-**Step 4 — Start Frame (`kf_38_start`):**
-> `50mm eye-level dynamic two-shot inside an intimate upscale lounge-club bathed in vibrant magenta and cyan laser rays: framed asymmetrically slightly off-center, @char_zoya (wearing her sparkling purple sequined corset top, silver hoops, and stacked silver bangles, wavy dark hair catching hot magenta rim light) leans energetically forward mid-dance with lips slightly parted mid-song and one hand raised toward the rhythm; right beside her slightly staggered back, @char_aryan (wearing his gold-embroidered black bomber jacket, silver chains, and tinted amber sunglasses) bounces to the groove with a cool closed-mouth smirk, glowing cyan-magenta LED ceiling grid and about fifteen blurred silhouettes behind them.`
+**Step 4 — Start Frame (`kf_38_start_v2`):**
+> `65mm eye-level tight chest-up two-shot inside an intimate upscale lounge-club bathed in vibrant magenta and cyan laser rays (faces large and crisp >=28% frame height): framed asymmetrically off-center, @char_zoya (right-center foreground, exact canonical face, sparkling purple sequined corset top, silver hoops, and stacked silver bangles, wavy dark hair catching hot magenta rim light) leans energetically forward mid-dance with lips slightly parted mid-song and one hand raised toward the rhythm; tight beside her slightly staggered left, @char_aryan (gold-embroidered black bomber jacket, silver chains, and tinted amber sunglasses) bounces to the groove with a cool closed-mouth smirk, glowing cyan-magenta LED ceiling grid and ~15 blurred silhouettes behind them.`
 
 **Step 5 — Video Animation Prompt (Zero `@` Tags):**
 > `Fast 45-degree curved gimbal arc sweeping smoothly left-to-right around the dancing pair at upbeat 120 BPM tempo: bouncing energetically to the heavy beat while the man grooves beside her with sharp head-nods, the woman gestures rhythmically with her raised hand and sings crisply, her lips clearly enunciating "Saath mein ab" as vivid cyan and magenta lasers streak past behind them, clean borderless cinema frame with no subtitles, no captions, and no on-screen text.`
@@ -139,10 +142,10 @@
 ### Shot #40 — Ultra-Low `20mm` Floor-Up Tracking Push (*"Aaja mere paas"*)
 * **Target File:** `shot_40.mp4` • **Enable Google Flow Audio/Dialogue**
 * **Timeline:** `1:32.125 – 1:34.125` (`48f`, syllable-sync via FFmpeg `setpts` + `-an`)
-* **Mode:** Start Frame Only (`kf_40_start`) • **Ingredients (Step 4):** `@char_zoya`
+* **Mode:** Start Frame Only (`kf_40_start_v2`, refreshed `1K`-gated) • **Ingredients (Step 4):** `@char_zoya`
 
-**Step 4 — Start Frame (`kf_40_start`):**
-> `20mm ultra-low floor-up (25-degree upward) dynamic tracking shot inside an intimate upscale lounge-club dancefloor bursting with cyan and electric magenta laser beams: towering energetically above ankle-high swirling neon floor fog, @char_zoya (wearing her sparkling purple sequined corset top, flowing black high-waisted trousers, silver hoops, and stacked silver bangles, wavy dark hair backlit in vibrant cyan) steps forward mid-groove with vibrant eye contact and lips slightly parted mid-song, glowing cyan-magenta LED ceiling grid and about fifteen loosely spaced blurred silhouettes fanning behind her.`
+**Step 4 — Start Frame (`kf_40_start_v2`):**
+> `35mm low-angle (15-degree upward) dynamic waist-up tracking medium close-up inside an intimate upscale lounge-club dancefloor bursting with cyan and electric magenta laser beams (face large and crisp >=28% frame height): framed waist-up above rising neon floor fog, @char_zoya (exact canonical face, wearing her sparkling purple sequined corset top, silver hoops, and stacked silver bangles, wavy dark hair backlit in vibrant cyan) grooves forward mid-step with vibrant eye contact and lips slightly parted mid-song, glowing cyan-magenta LED ceiling grid and ~15 loosely spaced blurred silhouettes fanning behind her.`
 
 **Step 5 — Video Animation Prompt (Zero `@` Tags):**
 > `Fast low-angle reverse tracking glide skimming smoothly above the glowing floor fog at upbeat 120 BPM club tempo: striding forward dynamically on the beat with flowing hair and expressive shoulder bounce, the woman sings crisply with joyful dance-pop energy, her lips clearly enunciating "Aa-jaa me-re paas" as vibrant cyan and magenta ceiling beams blaze overhead, clean borderless cinema frame with no subtitles, no captions, and no on-screen text.`
@@ -151,10 +154,13 @@
 
 ### Shot #41 — Through-Crowd Steadicam Hand-in-Hand Weave
 * **Target File:** `shot_41.mp4` • **Timeline:** `1:34.125 – 1:36.125` (`48f`)
-* **Mode:** Start Frame Only (`kf_41_start`) • **Ingredients (Step 4):** `@char_aryan`, `@char_zoya`
+* **Mode:** Start + End Frame (`kf_41_start_v2` + `kf_41_end_v2`, refreshed `1K`-gated) • **Ingredients (Step 4):** `@char_aryan`, `@char_zoya`
 
-**Step 4 — Start Frame (`kf_41_start`):**
-> `24mm eye-level Steadicam follow shot moving alongside and slightly behind @char_aryan and @char_zoya as they weave hand-in-hand through an intimate upscale lounge-club dancefloor: seen in dynamic three-quarter side-view with zero gaze toward the camera, @char_aryan (right, open black satin bomber jacket with gold sleeve embroidery, tinted amber sunglasses clearly visible in side profile) leads @char_zoya (left, sparkling purple sequined corset top, stacked silver bangles, wavy dark hair swinging) forward past blurred dark silhouettes of foreground clubgoers, sweeping cyan and electric magenta laser beams cutting brightly across the smoky room ahead.`
+**Step 4 — Start Frame (`kf_41_start_v2`):**
+> `35mm eye-level waist-up Steadicam follow shot moving alongside @char_aryan and @char_zoya as they weave hand-in-hand through an intimate upscale lounge-club dancefloor (faces sharp >=20% frame height): seen in dynamic three-quarter front-oblique view with zero gaze toward the camera, @char_aryan (right, open black satin bomber jacket with gold sleeve embroidery, silver chains, tinted amber sunglasses) leads @char_zoya (left, sparkling purple sequined corset top, silver hoops, stacked silver bangles, wavy dark hair swinging) forward past blurred dark foreground silhouettes, sweeping cyan and electric magenta laser beams cutting across the smoky room.`
+
+**Step 4 — End Frame (`kf_41_end_v2`) — Ingredients:** `kf_41_start_v2`, `@char_aryan`, `@char_zoya`
+> `35mm eye-level waist-up Steadicam follow shot progressed smoothly forward two steps around the exact same duo and club haze of Start Frame kf_41_start_v2: @char_aryan and @char_zoya continue weaving forward hand-in-hand smiling naturally toward the dancefloor ahead with crisp canonical faces and zero gaze toward the camera.`
 
 **Step 5 — Video Animation Prompt (Zero `@` Tags):**
 > `Fluid handheld Steadicam tracking glide weaving briskly alongside the couple through dark foreground silhouettes at 120 BPM club speed: keeping their focus ahead into the glowing dancefloor rather than the lens, the man and the woman glide forward hand-in-hand grooving effortlessly to the beat as sweeping cyan and magenta lasers flash across the haze.`
@@ -164,10 +170,10 @@
 ### Shot #42 — Low-Angle Diagonal Arc Lip-Sync (*"Dil mein hai tere"*)
 * **Target File:** `shot_42.mp4` • **Enable Google Flow Audio/Dialogue** (adapted from banked `#C1B-S3` design)
 * **Timeline:** `1:36.125 – 1:38.125` (`48f`, syllable-sync via FFmpeg `setpts` + `-an`)
-* **Mode:** Start Frame Only (`kf_42_start`) • **Ingredients (Step 4):** `@char_zoya`
+* **Mode:** Start Frame Only (`kf_42_start_v2`, refreshed `1K`-gated) • **Ingredients (Step 4):** `@char_zoya`
 
-**Step 4 — Start Frame (`kf_42_start`):**
-> `28mm low-angle (18-degree upward) dynamic diagonal medium shot inside an intimate upscale lounge-club dancefloor bathed in rich cyan and magenta floor fog: placed off-center left against soaring diagonal cyan-magenta laser beams and the glowing LED ceiling grid overhead, @char_zoya (wearing her sparkling purple sequined corset top, black high-waisted trousers, silver hoop earrings, and stacked silver bangles, wavy dark hair catching crisp electric cyan rim light) leans playfully mid-groove with lips slightly parted mid-song and one hand resting lightly near her collarbone, about fifteen loosely spaced blurred silhouetted clubgoers behind her.`
+**Step 4 — Start Frame (`kf_42_start_v2`):**
+> `50mm low-angle (12-degree upward) dynamic off-center chest-up medium close-up inside an intimate upscale lounge-club dancefloor bathed in rich cyan and magenta floor fog (face large and crisp >=30% frame height): placed off-center left against soaring diagonal cyan-magenta laser beams and the glowing LED ceiling grid overhead, @char_zoya (exact canonical face, wearing her sparkling purple sequined corset top, silver hoop earrings, and stacked silver bangles, wavy dark hair catching crisp electric cyan rim light) leans playfully mid-groove with lips slightly parted mid-song and one hand resting lightly near her collarbone, ~15 loosely spaced blurred silhouetted clubgoers behind her.`
 
 **Step 5 — Video Animation Prompt (Zero `@` Tags):**
 > `Energetic low-angle diagonal camera arc moving smoothly right-to-left around the dancer at upbeat 120 BPM club tempo: swaying her shoulders and tossing her wavy dark hair through glowing cyan haze, the woman sings with crisp, playful Hindi dance-pop vocal delivery, her lips clearly enunciating the 2-second lyric "Dil mein hai te-re" as sweeping cyan and magenta laser beams flash overhead, clean borderless cinema frame with no subtitles, no captions, and no on-screen text.`
@@ -188,10 +194,13 @@
 
 ### Shot #44 — Dirty Bar-Rail Cocktail Rack Lateral Slide
 * **Target File:** `shot_44.mp4` • **Timeline:** `1:40.125 – 1:42.125` (`48f`)
-* **Mode:** Start Frame Only (`kf_44_start`) • **Ingredients (Step 4):** `@char_aryan`, `@char_zoya`
+* **Mode:** Start + End Frame (`kf_44_start_v2` + `kf_44_end_v2`, refreshed `1K`-gated) • **Ingredients (Step 4):** `@char_aryan`, `@char_zoya`
 
-**Step 4 — Start Frame (`kf_44_start`):**
-> `50mm eye-level lateral tracking shot shooting past out-of-focus glowing electric cyan and hot magenta cocktails on a dark glossy bar rail in the foreground: in crisp midground focus across the hazy upscale lounge-club floor, @char_aryan (wearing his open black satin bomber jacket with gold sleeve embroidery, silver chains, and tinted amber sunglasses) and @char_zoya (wearing her sparkling purple sequined corset top, black trousers, and stacked silver bangles) dance playfully together facing each other mid-laugh with zero gaze at the camera, surrounded loosely by about fifteen silhouetted clubgoers under the cyan-magenta LED ceiling grid.`
+**Step 4 — Start Frame (`kf_44_start_v2`):**
+> `65mm eye-level tight waist/chest-up lateral tracking two-shot shooting past soft out-of-focus glowing electric cyan and hot magenta cocktails at the very bottom edge of a dark glossy bar rail (faces crisp >=24% frame height): in sharp midground focus, @char_aryan (right-center, open black satin bomber jacket with gold sleeve embroidery, silver chains, and tinted amber sunglasses) and @char_zoya (left-center, sparkling purple sequined corset top, silver hoops, and stacked silver bangles) dance playfully together facing each other mid-laugh with zero gaze at the camera, ~15 blurred silhouetted clubgoers under the cyan-magenta LED ceiling grid.`
+
+**Step 4 — End Frame (`kf_44_end_v2`) — Ingredients:** `kf_44_start_v2`, `@char_aryan`, `@char_zoya`
+> `65mm eye-level tight waist/chest-up lateral tracking two-shot slid smoothly 30 degrees right past the blurred glowing cocktails of Start Frame kf_44_start_v2: @char_aryan and @char_zoya continue dancing face-to-face laughing naturally with crisp, undistorted canonical faces and zero gaze at the camera.`
 
 **Step 5 — Video Animation Prompt (Zero `@` Tags):**
 > `Silky lateral slider glide drifting smoothly right past the blurred glowing cocktails in the foreground at upbeat 120 BPM club tempo: out across the hazy floor, the man and the woman groove effortlessly face-to-face laughing and swaying to the beat without looking at the camera as sweeping neon beams shimmer across the bar glass.`

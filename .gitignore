@@ -15,3 +15,9 @@ preview_*.mp4
 *.mp4
 *.mp3
 *.wav
+
+# Image plates, contact sheets & archived 360p sources/intermediates
+*.jpg
+*.jpeg
+*.png
+_archive*/
