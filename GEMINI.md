@@ -36,6 +36,10 @@
 - **At the end of each working session**, append a short entry (`### Session N — YYYY-MM-DD — Topic`) with 3 bullets: **Worked**, **Didn't work / Gotchas**, and **Promoted to `GEMINI.md`? (`Yes`/`No`)**.
 - When a video ships, promote only universal `Yes` rules into this root `GEMINI.md` so session knowledge compounds without bloating this file.
 
+### Chat Session Naming Convention
+- **Per-Video Chats:** `[V<NN>] <Song Name> — S<N>: <Phase>` (maps `S<N>` 1:1 to `### Session N` in `videos/NN_<slug>/LEARNINGS.md`).
+- **Channel / Ops Chats:** `[CH] <Topic>` (e.g., `[CH] Monorepo Setup & Backup Workflow`, `[CH] YouTube Audit — Day +14 (2026-12-22)`).
+
 ### Media Storage Standard (Google One AI Pro 5 TB)
 - **Git tracks text only** (scripts, prompts, markdown, Swift tools). `.gitignore` blocks all `.mp4/.mov/.mp3/.wav/.jpg/.png` binaries and scratch folders (`trimmed_*/`, `_archive*/`, `*_rough_cut.mp4`).
 - **Back up irreplaceable keepers to Google Drive** mirroring the repo path:
