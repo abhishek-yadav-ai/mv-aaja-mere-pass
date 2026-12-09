@@ -5,19 +5,29 @@
 trimmed/
 trimmed_*/
 concat_*.txt
+shorts_tmp/
+.tmp/
+scripts/bin/
 
 # Rendered exports & test previews
 *_rough_cut.mp4
 *_with_music.mp4
 preview_*.mp4
 
-# Raw Google Flow clips & master audio (keep local / back up separately; repo has no Git LFS)
+# Raw video, audio & media exports (keep local / back up to Google Drive; repo has no Git LFS)
 *.mp4
+*.mov
+*.mkv
 *.mp3
 *.wav
+*.m4a
+*.aac
+*.flac
 
-# Image plates, contact sheets & archived 360p sources/intermediates
+# Image plates, contact sheets, thumbnails & archived 360p sources/intermediates
 *.jpg
 *.jpeg
 *.png
+*.webp
+*.gif
 _archive*/
