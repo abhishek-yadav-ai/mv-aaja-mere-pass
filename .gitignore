@@ -8,6 +8,7 @@ concat_*.txt
 shorts_tmp/
 .tmp/
 scripts/bin/
+_backup_staging/
 
 # Rendered exports & test previews
 *_rough_cut.mp4

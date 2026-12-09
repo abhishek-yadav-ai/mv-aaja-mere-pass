@@ -42,6 +42,7 @@
   `Google Drive / a3y-music-videos / {characters/, videos/NN_<slug>/}`
   - **Keep & Back Up (~400–500 MB/video):** master audio, final `720p` export, `clips_720p/`, `shorts/`, `thumbnails/`, `flowmusic_batch/` plates/exports, and canonical character plates.
   - **Skip / Disposable (~900 MB/video):** `trimmed_*/`, `concat_*.txt`, `*_rough_cut.mp4`, `*_with_music.mp4`, and `_archive_360p/` (safe to delete locally after Drive backup is verified).
+  - **Stage Clean Upload Folder:** Run `./scripts/stage_backup.sh videos/NN_<slug>` to copy only keepers into `_backup_staging/<slug>/` for drag-and-drop into Google Drive, then delete `_backup_staging/<slug>/`.
 
 ---
 
