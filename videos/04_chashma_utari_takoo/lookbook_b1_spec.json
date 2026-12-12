@@ -1,0 +1,49 @@
+{
+  "title": "Chashma Utari Takoo — Block 1 Comic-Book Lookbook (0:00.00 – 0:16.00)",
+  "subtitle": "8 bars / 32 beats / 384 frames @ 24 fps (120.00 BPM) • Nano Banana 3 Native 2K (0 credits)",
+  "columns": 2,
+  "panels": [
+    {
+      "shot_id": "b1_01",
+      "timeline": "0:00.00–0:03.00 (6b / 72f)",
+      "meta": "WS High-Angle Upper Landing • Start Frame Only",
+      "caption": "Intro (Bansuri breeze): From the upper-right landing, Neha aims her silver camera down-left at Aarav sitting below.",
+      "image_path": "/Users/ayadav/dev/mv-aaja-mere-pass/videos/04_chashma_utari_takoo/keyframes/kf_b1_01_start.jpg"
+    },
+    {
+      "shot_id": "b1_02",
+      "timeline": "0:03.00–0:06.00 (6b / 72f)",
+      "meta": "MWS Eye-Level Left Arch • Start Frame Only",
+      "caption": "Intro (Flute lifts): Aarav relaxes in the left oak armchair wearing shades, glued to his phone beside iced lattes & keys.",
+      "image_path": "/Users/ayadav/dev/mv-aaja-mere-pass/videos/04_chashma_utari_takoo/keyframes/kf_b1_02_start.jpg"
+    },
+    {
+      "shot_id": "b1_03",
+      "timeline": "0:06.00–0:08.00 (4b / 48f)",
+      "meta": "MCU 85mm Upper Landing • Start Frame Only",
+      "caption": "Intro Riser: Neha lowers her silver rangefinder camera after snapping a candid shot, smiling down-left at Aarav.",
+      "image_path": "/Users/ayadav/dev/mv-aaja-mere-pass/videos/04_chashma_utari_takoo/keyframes/kf_b1_03_start.jpg"
+    },
+    {
+      "shot_id": "b1_04",
+      "timeline": "0:08.00–0:11.00 (6b / 72f)",
+      "meta": "OTS M2S 85mm Diagonal L→R • Start Frame Only",
+      "caption": "Hook 1A (\"Chashma utari takoo yau...\"): Neha sits across in the right oak armchair, camera on table, flashing a teasing smile.",
+      "image_path": "/Users/ayadav/dev/mv-aaja-mere-pass/videos/04_chashma_utari_takoo/keyframes/kf_b1_04_start.jpg"
+    },
+    {
+      "shot_id": "b1_05",
+      "timeline": "0:11.00–0:13.00 (4b / 48f)",
+      "meta": "MCU 85mm Reverse Front-Left • Start Frame Only",
+      "caption": "Hook 1A (\"Neela samandar saamne chhai...\"): Beside the iced latte, Aarav lowers his phone with an intrigued smile.",
+      "image_path": "/Users/ayadav/dev/mv-aaja-mere-pass/videos/04_chashma_utari_takoo/keyframes/kf_b1_05_start.jpg"
+    },
+    {
+      "shot_id": "b1_06",
+      "timeline": "0:13.00–0:16.00 (6b / 72f)",
+      "meta": "M2S 45mm Dead-Center Frontal • Start Frame Only",
+      "caption": "Hook 1A (\"...nazari mila diyau ne yau!\"): Across iced lattes, keys & camera, Neha rests her cheek smiling; chemistry sparks.",
+      "image_path": "/Users/ayadav/dev/mv-aaja-mere-pass/videos/04_chashma_utari_takoo/keyframes/kf_b1_06_start.jpg"
+    }
+  ]
+}

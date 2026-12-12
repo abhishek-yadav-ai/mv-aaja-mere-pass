@@ -79,6 +79,20 @@
 - Reuse [`scripts/build_shorts.sh`](scripts/build_shorts.sh) + [`scripts/render_caption.swift`](scripts/render_caption.swift) from each video's `assemble_shorts.sh`.
 - Use beat-synced (`16s–30s`) cuts with a top hook pill, kinetic 2-line lyrics in safe zones, and a bottom `FULL MV ↓` CTA pill; link the long-form MV via YouTube's **Related video** field, stagger uploads by 48–72h, and never duplicate-reupload identical Shorts MP4s.
 
+### D. Lean Studio Production Loop (4 Roles + QA Critic)
+- **One-Time Song Prep (`0` Video Credits):**
+  1. **Music Analyst:** Measures exact BPM, downbeat anchor, `24 fps` bar/frame map, energy risers/drops, vocal splits, and lyrics.
+  2. **Story & Casting Lead:** Writes the pure narrative beat sheet (zero camera/lens jargon) and locks cast, wardrobe, props, non-repeating sets, and `0`-credit `1K` `@char_*` & `@loc_*` plates.
+- **Repeatable `10–16s` Block Loop (4–8 Bars per Pass):**
+  3. **Visual Director *(Director + D.O.P.)*:** Converts the block's story beats into a beat-locked shot sheet (exact `24 fps` durations, lighting arc, shot-size/angle variety, blocking, `Start Frame Only` vs `Start+End`).
+  4. **Flow Operator & Editor:** Generates `0`-credit `1K` starting frames (`kf_<id>_start`, plus `kf_<id>_end` for `Start+End` shots), stitches them into a **Comic-Book Lookbook** (`lookbook_secNN.jpg`), then renders approved clips, trims cold starts, and assembles the `10–16s` rough cut with music in FFmpeg.
+  5. **QA Critic *(Automated Gate before Human Review)*:**
+     - **Gate A (Lookbook QA — `0` Credits):** Checks the comic-book grid for likeness, prop/wardrobe continuity, and repetitive centered MCUs before spending video credits.
+     - **Gate B (Clip QA — Post-Render):** Inspects extracted clip frames for director intent, AI artifacts (appearing/disappearing props, extra limbs, morphing sets), character drift, unnatural warps, and `0:00–0:01` static cold starts; regenerates/flags bad clips before human handoff.
+- **Human Checkpoints (Executive Producer — Every `10–16s` Block):**
+  - **Review 1 (`0` Credits):** Approve/tweak the **Comic-Book Lookbook** before video generation.
+  - **Review 2 (Post-QA):** Review the QA-verified `10–16s` assembled cut with music before moving to the next block.
+
 ---
 
 ## 4. Channel Catalog Index
@@ -88,4 +102,5 @@
 | **01** | *Steaming Hot Momos – Kathmandu to Alaska Rap* | `1ievC-gCfuU` | `1:04` SD | Standalone | *(pre-repo)* |
 | **02** | *Naya Daur – Hindi Motivational Hip-Hop Anthem* | `Lb1khJWHYbk` | `1:11` SD | Standalone | *(pre-repo)* |
 | **03** | *Neon Bawaal – Hindi Club Party Anthem* | `uzt8oh45BII` | `2:55` HD (`720p`) | Aryan & Zoya | [`videos/03_neon_bawaal/`](videos/03_neon_bawaal/README.md) |
-| **04** | *TBD (Next Release)* | — | — | TBD | `videos/04_<slug>/` |
+| **04** | *Chashma Utari Takoo – Maithili Summer Pop* | — | `1:58` (Planned `720p` • *Paused @ B1 Lookbook*) | Aarav & Neha *(Series Debut)* | [`videos/04_chashma_utari_takoo/`](videos/04_chashma_utari_takoo/README.md) |
+| **05** | *Pyaar Chori Chori* | — | `TBD` (Planned `720p`) | TBD | [`videos/05_pyaar_chori_chori/`](videos/05_pyaar_chori_chori/README.md) |
